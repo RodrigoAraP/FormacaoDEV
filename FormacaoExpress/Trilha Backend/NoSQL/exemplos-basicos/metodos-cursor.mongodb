@@ -1,0 +1,11 @@
+db.clientes.find({}).count()
+
+db.clientes.find().limit(4)
+
+db.clientes.find().skip(2)
+
+db.clientes.find().skip(2).limit(2)
+db.clientes.find().skip(4).limit(2)
+
+db.clientes.find().sort({saldo: 1}) // ordem crescente
+db.clientes.find({},{nome: 1, saldo: 1, _id: 0}).sort({saldo: -1}) // ordem decrescente

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio</title>
+</head>
+
+<body>
+  <h1>Cadastro de Receita/Despesa</h1>
+  <form>
+    <div>
+      <b>Descricao</b>
+      <div>
+        <input type="text">
+      </div>
+    </div>
+
+    <div>
+      <b>Observacao</b>
+      <div>
+        <textarea></textarea>
+      </div>
+    </div>
+
+    <div>
+      <b>Tipo</b>
+      <div>
+        <span>Receita</span>
+        <input type="radio" name="tipo" value="receita">
+        <span>Despesa</span>
+        <input type="radio" name="tipo" value="despesa">
+      </div>
+    </div>
+
+    <div>
+      <b>Valor</b>
+      <div>
+        <input type="number" min="0" max="10000">
+      </div>
+    </div>
+
+    <div>
+      <b>Consolidado?</b>
+      <div>
+        <input type="checkbox" name="consolidado">
+      </div>
+    </div>
+
+    <div>
+      <b>Conta Associada</b>
+      <div>
+        <select name="conta">
+          <option value="1">Conta 1</option>
+          <option value="2">Conta 2</option>
+          <option value="3">Conta 3</option>
+          <option value="4">Conta 4</option>
+          <option value="5">Conta 5</option>
+        </select>
+      </div>
+    </div>
+
+    <div>
+      <button>Salvar</button>
+      <button>Cancelar</button>
+
+    </div>
+  </form>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+db.clientes.find()
+
+db.clientes.findOne()
+
+// operadores de comparação
+db.clientes.find({saldo: {$gt: 120}}) // maior que
+db.clientes.find({saldo: {$gte: 120}}) // maior ou igual a
+db.clientes.find({saldo: {$lt: 120}}) // menor que
+db.clientes.find({saldo: {$lte: 120}}) // menor ou igual a
+
+db.clientes.find({nome: {$in: ["Ana", "Rodrigo"]}}) // dentro de um conjunto
+db.clientes.find({nome: {$nin: ["Ana", "Rodrigo"]}}) // fora de um conjunto
+
+db.clientes.find({nome: {$eq: "Ana"}}) // igual a
+db.clientes.find({nome: "Ana"}) // igual a
+db.clientes.find({nome: {$ne: "Ana"}}) // diferente de
+
+// operadores lógicos
+db.clientes.find({$and: [{nome: "Rodrigo"}, {saldo: {$gte: 10}}]}) // e
+db.clientes.find({$or: [{nome: "Rodrigo"}, {saldo: {$gte: 10}}]}) // ou
+db.clientes.find({nome: {$not: {$eq: 'Rodrigo'}}}) // não
+
+// operadores de elemento
+db.clientes.find({email: {$exists: true}}) // existe
+db.clientes.find({email: {$exists: false}}) // não existe
+db.clientes.find({saldo: {$type: "double"}}) // tipo
+
+// selecionando campos
+db.clientes.find({saldo: {$gt: 10}}, {nome: 1, saldo: 1, email: 1, _id: 0}) // inclui campos específicos

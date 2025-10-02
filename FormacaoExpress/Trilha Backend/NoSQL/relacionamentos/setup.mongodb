@@ -1,0 +1,24 @@
+db.autores.insertMany([
+  {
+    nome: "Ana",
+    email: "ana@example.com"
+  },
+  {
+    nome: "Bruno",
+    email: "bruno@example.com"
+  },
+  {
+    nome: "Carla",
+    email: "carla@example.com"
+  },
+  {
+    nome: "Daniel",
+    email: "daniel@example.com"
+  },
+  {
+    nome: "Elisa",
+    email: "elisa@example.com"
+  }
+])
+
+db.autores.find({nome: "Elisa"})

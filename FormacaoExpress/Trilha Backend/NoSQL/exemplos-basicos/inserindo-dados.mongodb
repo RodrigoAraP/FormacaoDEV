@@ -1,0 +1,33 @@
+db.clientes.insertOne({
+  nome: "João",
+  telefone: "(12) 34567-8901",
+  idade: 35,
+  saldo: 150
+})
+
+db.clientes.find()
+
+db.clientes.insertMany([
+  {
+    nome: 'Ana',
+    email: 'ana@example.com',
+    idade: 21,
+    saldo: 200.50
+  },
+  { 
+    nome: 'Rodrigo',
+    email: 'rodrigo@example.com',
+    idade: 22,
+    saldo: 10.54
+  },{
+    nome: 'Lucas',
+    idade: 25,
+    saldo: 57.14
+  }, {
+    nome: 'Fernanda',
+    idade: 30,
+    telefone: '(11) 98765-4321',
+    email: 'fernanda@example.com',
+    saldo: 120
+  }
+])

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlexBox</title>
+  <style>
+    .flexbox {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+  .externo {
+    height: 400px;
+    background-color: crimson;
+    border: 5px solid black;
+  }
+
+  .interno {  
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    background-color: dodgerblue;
+    border: 5px solid black;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+  }
+
+  .cor1 {
+    background-color: fuchsia;
+  }
+
+  .cor2 {
+    background-color: coral;
+  }
+
+  </style>
+</head>
+
+<body>
+  <h1>FlexBox #3</h1>
+
+  <span>Container</span>
+  <div class="externo flexbox">
+    <div class="interno cor1">1</div>
+    <div class="interno">2</div>
+    <div class="interno cor2">3</div>
+
+  </div>
+  
+  <a href="./exercicios.html">Votlar</a>
+</body>
+
+</html>

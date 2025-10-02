@@ -1,0 +1,2 @@
+DESC personagem;
+DESC planeta;

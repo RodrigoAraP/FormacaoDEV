@@ -1,0 +1,37 @@
+db.postagemReferencia.aggregate([
+  {
+    $lookup: {
+      from: "autores",
+      localField: "autor",
+      foreignField: "_id",
+      as: "autor"
+    }
+  }, { $unwind: "$autor" }
+])
+
+db.postagemReferencia.aggregate([
+  { $unwind: "$comentarios" },
+  {
+    $lookup: {
+      from: "autores",
+      localField: "comentarios.autor",
+      foreignField: "_id",
+      as: "comentarios.autor"
+    }
+  }, { $unwind: "$comentarios.autor" },
+  {
+    $group: {
+      _id: "$_id",
+      titulo: { $first: "$titulo" },
+      conteudo: { $first: "$conteudo" },
+      visulizacoes: { $first: "$visulizacoes" },
+      autor: { $first: "$autor" },
+      comentarios: {
+        $push: {
+          texto: "$comentarios.texto",
+          autor: "$comentarios.autor"
+        }
+      }
+    }
+  }
+])

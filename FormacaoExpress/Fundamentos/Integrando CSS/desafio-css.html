@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card</title>
+
+  <style>
+    body{
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: #fff;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card{
+      width: 350px;
+      border-radius: 10px;
+      background-color: #222;
+      margin: 50px;
+      overflow: hidden;
+    }
+
+    .card img{
+      width: 100%;
+    }
+
+    .informacoes{
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      justify-content: space-between;
+      padding: 20px;
+      color: #aaa;
+      
+    }
+
+    .informacoes h2{
+      margin: 0;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .informacoes p{
+      font-size: 14px;
+      display: flex;
+      text-align: justify;
+    }
+
+    .avaliacao{
+      display: flex;
+      gap: 5px;
+    }
+
+    .avaliacao img{
+      width: 20px;
+    }
+
+  </style>
+</head>
+<body>
+  <h1>Desafio CSS</h1> 
+
+  <div class="card">
+    <img src="https://th.bing.com/th/id/OIP.qbpl37bNMKk2DJtMIZYY0wHaE8?rs=1&pid=ImgDetMain" alt="produto">
+    <div class="informacoes">
+      <h2>Kit Atenado 2024</h2>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vero officiis pariatur voluptatibus at vitae iure nihil ex optio. Architecto consequatur laborum rerum soluta nihil minima quaerat id consectetur non reprehenderit.</p>
+      <div class="avaliacao">
+        <img src="https://upload.wikimedia.org/wikipedia/donate/4/44/YellowStar.svg" alt="estrela">
+        <img src="https://upload.wikimedia.org/wikipedia/donate/4/44/YellowStar.svg" alt="estrela">
+        <img src="https://upload.wikimedia.org/wikipedia/donate/4/44/YellowStar.svg" alt="estrela">
+        <img src="https://upload.wikimedia.org/wikipedia/donate/4/44/YellowStar.svg" alt="estrela">
+        <img src="https://upload.wikimedia.org/wikipedia/donate/4/44/YellowStar.svg" alt="estrela">
+      </div>
+    </div>
+  </div>
+
+  <a href="./exercicios.html">Votlar</a>
+</body>
+</html>

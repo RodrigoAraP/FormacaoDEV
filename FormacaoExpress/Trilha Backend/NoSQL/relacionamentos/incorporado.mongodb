@@ -1,0 +1,27 @@
+db.postagemIncorporado.insertOne({
+  titulo: "Primeira Postagem",
+  conteudo: "Conteúdo da primeira postagem",
+  visulizacoes: 86,
+  autor: {
+    nome: "Ana",
+    email: "ana@example.com"
+  },
+  comentarios: [
+    {
+      texto: "Ótima postagem!",
+      autor: {
+        nome: "Carla",
+        email: "carla@example.com"
+      }
+    },
+    {
+      texto: "Muito informativo, obrigado por compartilhar.",
+      autor: {
+        nome: "Elisa",
+        email: "elisa@example.com"
+      }
+    }
+  ]
+})
+
+db.postagemIncorporado.find()

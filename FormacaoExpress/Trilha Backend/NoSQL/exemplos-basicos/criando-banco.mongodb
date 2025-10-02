@@ -1,0 +1,3 @@
+use("basicos")
+
+db.clientes.insertOne({nome: "Ana" })

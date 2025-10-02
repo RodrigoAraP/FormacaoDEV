@@ -1,0 +1,7 @@
+db.clientes.find()
+
+db.clientes.deleteMany({newsletter: {$exists: true}})
+
+db.clientes.deleteOne({nome: {$exists: true}})
+
+db.clientes.deleteMany({}) // cuidado ao usar esse comando, ele apaga todos os documentos da coleção

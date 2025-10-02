@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario</title>
+</head>
+
+<body>
+  <h2>Formulario</h2>
+  <form action="exercicios.html" method="post">
+    <div>
+      <label for="name">Nome: </label>
+      <input type="text" id="nome" name="nome" required>
+    </div>
+    <div>
+      <label for="email">E-mail: </label>
+      <input type="email" id="email" name="email" required>
+    </div>
+    <div>
+      <label for="snha">Senha:</label>
+      <input type="password" id="senha" name="senha" required>
+    </div>
+    <div>
+      <div><label for="bio">Sobre voce</label></div>
+      <textarea name="bio" id="bio" cols="25" rows="5"></textarea>
+    </div>
+    <div>
+      <input type="radio" id="sexo" name="sexo" value="masculino">
+      <label for="masculino">Masculino</label>
+      <input type="radio" id="sexo" name="sexo" value="feminino">
+      <label for="feminino">Feminino</label>
+    </div>
+    <div>
+      <select name="plano" id="plano">
+        <option value="free">Free</option>
+        <option value="basic">Basic</option>
+        <option value="plus">Plus</option>
+      </select>
+    </div>
+    <div>
+      <input type="checkbox" id="aceito" name="aceito" required>
+      <label for="aceito">Aceito os termos de uso</label>
+    <div>
+      <button>Salvar</button>
+      <button type="reset">Limpar</button>
+    </div>
+  </form>
+</body>
+
+</html>

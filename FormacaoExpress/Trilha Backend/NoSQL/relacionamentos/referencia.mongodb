@@ -1,0 +1,18 @@
+db.postagemReferencia.insertOne({
+  titulo: "Primeira Postagem",
+  conteudo: "Conteúdo da primeira postagem",
+  visulizacoes: 86,
+  autor: ObjectId("68d358e8393f22b642f87525"), // Referência ao _id do autor
+  comentarios: [
+    {
+      texto: "Ótima postagem!",
+      autor: ObjectId("68d358e8393f22b642f87527") 
+    },
+    {
+      texto: "Muito informativo, obrigado por compartilhar.",
+      autor: ObjectId("68d358e8393f22b642f87529") 
+    }
+  ]
+})
+
+db.postagemReferencia.find()

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tags Formulario</title>
+</head>
+
+<body>
+  <h1>Tags Formulario</h1>
+  <form action="/salvar">
+    <input name="nome" type="text" value="Rodrigo Araujo" placeholder="Informe seu Nome">
+    <input nome="email" type="email" placeholder="Informe seu E-mail">
+    <input name="senha" type="password" placeholder="Informe sua Senha">
+    <input nome="produtos" type="number" min="0" max="10" placeholder="Quantidade de produtos">
+    <input type="tel" name="telefone" placeholder="Informe seu Telefone">
+
+    <div>
+      <label>Ja e cadastrado?</label>
+      <input id="cliente" nome="cliente" type="checkbox">
+    </div>
+    <div>
+      <label>Sexo</label>
+      <input id="masculino" name="sexo" type="radio" value="masculino">
+      <label for="masculino">Masculino</label>
+      <input id="feminino" name="sexo" type="radio" value="feminino">
+      <label for="feminino">Feminino</label>
+    </div>
+
+    <select name="tipo">
+      <option value="1">Tipo 1</option>
+      <option value="2">Tipo 2</option>
+      <option value="3">Tipo 3</option>
+      <option value="4">Tipo 4</option>
+      <option value="5">Tipo 5</option>
+    </select>
+
+    <button>Salvar</button>
+  </form>
+</body>
+
+</html>

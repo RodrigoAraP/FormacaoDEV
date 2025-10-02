@@ -1,0 +1,66 @@
+db.clientes.updateMany({ email: { $exists: true } }, { $set: { newsletter: true } })
+
+db.clientes.updateOne({ email: { $exists: true } }, { $set: { meioPagamento: 'Dinheiro' } })
+
+db.clientes.updateOne({
+  _id: ObjectId("68d34acfd26e514e23bdada8")
+}, {
+  $set: { newsletter: true }
+})
+
+db.clientes.updateOne({
+  idade: { $gte: 30 }
+}, {
+  $inc: { saldo: 100 } // incrementar
+})
+
+
+db.clientes.updateOne({
+  nome: "Lucas"
+}, {
+  $mul: { idade: 2 } // multiplicar
+})
+
+db.clientes.updateOne({
+  idade: { $gte: 30 }
+}, {
+  $inc: { saldo: -100 } // decrementar
+})
+
+db.clientes.updateOne({
+  nome: "Lucas"
+}, {
+  $mul: { idade: 1/2 } // dividir
+})
+
+db.clientes.updateMany({
+  telefone: { $exists: true }
+},{
+  $rename: { telefone: 'telefone_principal' } // renomear campo
+})
+
+db.clientes.updateMany({
+  telefone_principal: { $exists: true }
+},{
+  $unset: { telefone_principal: "" } // remover campo
+})
+
+db.clientes.updateOne({
+  nome: "Lucas"
+}, {
+  $set: {coresPreferidas: ["azul", "verde"]}
+})
+
+db.clientes.updateOne({
+  nome: "Lucas"
+}, {
+  $push: {coresPreferidas: "Vermelho"}
+})
+
+db.clientes.updateOne({
+  nome: "Lucas"
+}, {
+  $pull: {coresPreferidas: "azul"}
+})
+
+db.clientes.find()

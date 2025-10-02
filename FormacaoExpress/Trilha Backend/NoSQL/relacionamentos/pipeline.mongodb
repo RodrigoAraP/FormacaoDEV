@@ -1,0 +1,39 @@
+db.autores.find({ email: { $exists: true } }, { nome: 1, _id: 0 })
+
+db.autores.aggregate([
+  { $match: { email: { $exists: true } } },
+  { $project: { nome: 1, _id: 0 } }
+])
+
+db.autores.aggregate([
+  { $project: { nome: 1, email: 1, _id: 0 } },
+  { $match: { email: { $exists: true } } },
+  { $project: { nome: 1 } }
+])
+
+db.postagemIncorporado.find()
+
+db.postagemIncorporado.aggregate([
+  {
+    $group: {
+      _id: "$autor.nome",
+      totalVisualizacoes: { $sum: "$visulizacoes" },
+      titulosPosts: { $push: "$titulo" }
+    }
+  },
+  { $sort: { totalVisualizacoes: -1 } },
+  { $limit: 1 }
+])
+
+db.postagemIncorporado.aggregate([
+  { $match: { "autor.nome": { $ne: "Ana" } } },
+  { $unwind: "$comentarios" },
+  {
+    $group: {
+      _id: "$comentarios.autor.nome",
+      qtdeComentarios: { $sum: 1 },
+      postsComentados: { $push: "$titulo" }
+    }
+  },
+  { $sort: { qtdeComentarios: -1 } },
+])

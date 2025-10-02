@@ -1,0 +1,32 @@
+* {
+  border: none;
+  font-size: 1rem;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.bg-black { background-color: black; }
+.bg-blue-500 { background-color: #3B82F6; }
+.text-white { color: white; }
+
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.justify-center { justify-content: center; }
+.items-center { align-items: center; }
+.min-h-screen { min-height: 100vh; }
+
+.px-6 { padding-left: 20px; padding-right: 20px; }
+.py-3 { padding-top: 10px; padding-bottom: 10px; }
+
+.rouded-md { border-radius: 10px; }
+
+.text-xl { font-size: 1.25rem; }
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
